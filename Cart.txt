@@ -1,0 +1,2 @@
+BuyerID | ProductID | Quantity
+13 | 12 | 2
